@@ -3,7 +3,7 @@ title: "BoltzのReverse Swapをregtestで追う — HODL invoiceとオンチェ�
 emoji: "🔁"
 type: "tech"
 topics: ["bitcoin", "lightning", "blockchain"]
-published: false
+published: true
 ---
 
 ## はじめに
