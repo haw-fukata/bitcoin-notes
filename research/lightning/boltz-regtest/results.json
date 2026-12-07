@@ -1,0 +1,71 @@
+{
+  "network": "regtest",
+  "checkedOn": "2026-12-07",
+  "tests": {
+    "reverseSwap": {
+      "id": "sCgFb8s8QLuo",
+      "invoiceSat": 100000,
+      "lockupSat": 99346,
+      "paymentHash": "7383370799e06fbd3369bffcf577461a34143764b4194ef354f8deb59fadc045",
+      "statusBefore": "transaction.mempool",
+      "paymentBefore": "IN_FLIGHT",
+      "wrongPreimage": {
+        "allowed": false,
+        "reason": "mempool-script-verify-flag-failed (Script failed an OP_EQUALVERIFY operation)"
+      },
+      "shortPreimage": {
+        "allowed": false,
+        "reason": "mempool-script-verify-flag-failed (Script failed an OP_EQUALVERIFY operation)"
+      },
+      "wrongSigner": {
+        "allowed": false,
+        "reason": "mempool-script-verify-flag-failed (Invalid Schnorr signature)"
+      },
+      "validClaim": {
+        "allowed": true,
+        "reason": null
+      },
+      "claimTxid": "41e403af6d04a843d002c1d4db3cde0438d7273d35302e7647b703b775f01eb6",
+      "lockupTxid": "80726300435663ea3fe1c7e63b58fd173488e5bd35c025eb3d386cd384aa62d3",
+      "witnessItemBytes": [
+        64,
+        32,
+        61,
+        65
+      ],
+      "claimScriptAsm": "OP_SIZE 32 OP_EQUALVERIFY OP_HASH160 0f12f79db3a5e50b046fcb2a29829eb3fcaf7f41 OP_EQUALVERIFY ab60a7373c799e9ea4248a0be139afbaaf5c0700783f1df646bdc33f46de0411 OP_CHECKSIG",
+      "refundScriptAsm": "defe74e5f8393f9c48d9c9fb0bf49a883adac25269890bb1d2d7c41af619f2d5 OP_CHECKSIGVERIFY 346 OP_CHECKLOCKTIMEVERIFY",
+      "paymentAfter": "SUCCEEDED",
+      "statusAfter": "invoice.settled",
+      "confirmations": 1
+    },
+    "refundFixture": {
+      "scope": "local UTXO using official reverseSwapTree; not a Boltz API swap",
+      "expiry": 208,
+      "before": {
+        "allowed": false,
+        "reason": "non-final"
+      },
+      "after": {
+        "allowed": true,
+        "reason": null
+      },
+      "claimAlsoValidAfterExpiry": {
+        "allowed": true,
+        "reason": null
+      },
+      "refundTxid": "9be674b1ffa71ae11efc46afbd0099c5570dba34c90928d041f8c6a46451e2bf",
+      "confirmations": 1
+    },
+    "scriptSize": {
+      "hash160Bytes": 61,
+      "sha256Bytes": 73,
+      "savedBytes": 12
+    }
+  },
+  "bitcoin": "/Satoshi:31.1.0/",
+  "lnd": "0.21.1-beta commit=",
+  "boltz": {
+    "version": "3.13.0-4d131ef8"
+  }
+}
