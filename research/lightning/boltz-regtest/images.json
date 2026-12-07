@@ -1,0 +1,12 @@
+{
+  "boltz/bitcoin-core:latest": "boltz/bitcoin-core@sha256:b225dff8e72701ebb15f67cb9f75ae8c4997bd08da392569d47245e99e6fc27c",
+  "boltz/boltz:latest": "boltz/boltz@sha256:8d495425bcf8083e842a54daa7d92328bccda8d0e6ec4742384428289bd40fb7",
+  "boltz/c-lightning-plugins:latest": "boltz/c-lightning-plugins@sha256:25883773e0488261388820369fff7644a7fe568f2a36ec1fec39f7de0c345e76",
+  "boltz/elements:latest": "boltz/elements@sha256:237653218d7d7c9fdb1f0d2af9eaecc160b8d62f848ec988110ed239bbc8a3fb",
+  "boltz/foundry:latest": "boltz/foundry@sha256:516fea88ba42053230612e26e38d5eaddae7ba949c13794ffe2dd6544f52b8a3",
+  "boltz/lnd:latest": "boltz/lnd@sha256:a012d7a63e9622b505ec1c288f4454311b80cd2429d5a90f2ee482cac8010428",
+  "boltz/scripts:latest": "boltz/scripts@sha256:47f8682a2a4e698f0539e1bd11b3631927b415886719be5fdc8d4a0344375dba",
+  "boltz/web-app:latest": "boltz/web-app@sha256:f84388fa0448e4c3efa27d7b0ced4c6c451638e881f9221903b44fc581fbc86a",
+  "nginx:alpine": "nginx@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae",
+  "postgres:18-alpine": "postgres@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71"
+}
